@@ -3,7 +3,7 @@ name: Lingos Daily Auto
 on:
   workflow_dispatch:
   schedule:
-    - cron: '7 5 * * *'
+    - cron: '6 5 * * *'
 
 jobs:
   run-lingos:
